@@ -1,0 +1,1 @@
+* 100 - Krowa na bramce (In) 
